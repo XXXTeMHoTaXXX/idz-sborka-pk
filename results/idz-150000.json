@@ -1,0 +1,162 @@
+{
+  "budget_rub": 150000.0,
+  "scenario": "Игры Full HD",
+  "ranked": [
+    {
+      "name": "Core i5-12400F / RTX 5060",
+      "case": "15_intel_yes",
+      "selection": {
+        "процессор": "Процессор Intel Core i5 - 12400F OEM [ID 421881]",
+        "видеокарта": "Видеокарта NVIDIA GeForce RTX 5060 Gigabyte WINDFORCE OC 8GB (GV-N5060WF2OC-8GD) [ID 500471]",
+        "плата": "Материнская плата MSI PRO H610M-E DDR4 [ID 447404]",
+        "озу": "Оперативная память 16GB DDR4 3200MHz Netac (NTBSD4P32SP-16) [ID 8065]",
+        "SSD": "Накопитель SSD 1TB Kingston NV3 (SNV3S/1000G) [ID 699695]",
+        "БП": "Блок питания 650W DeepCool PF650 [ID 421784]",
+        "кулер": "Кулер DeepCool AG400 [ID 418597]",
+        "корпус": "Корпус Zalman T8 Black [ID 387081]"
+      },
+      "failures": [],
+      "unknown": [],
+      "price_rub": 111010.0,
+      "inputs": {
+        "performance": 75,
+        "budget": 100,
+        "upgrade": 37.71186440677966
+      },
+      "status": "candidate",
+      "score": 76.32019045037107
+    },
+    {
+      "name": "Ryzen 5 5600 / RTX 5060",
+      "case": "01_fhd_yes",
+      "selection": {
+        "процессор": "Процессор AMD Ryzen 5 5600 OEM [ID 418665]",
+        "видеокарта": "Видеокарта NVIDIA GeForce RTX 5060 Gigabyte WINDFORCE OC 8GB (GV-N5060WF2OC-8GD) [ID 500471]",
+        "плата": "Материнская плата ASUS PRIME B550M-K [ID 356525]",
+        "озу": "Оперативная память 16GB DDR4 3200MHz Netac (NTBSD4P32SP-16) [ID 8065]",
+        "SSD": "Накопитель SSD 1TB Kingston NV3 (SNV3S/1000G) [ID 699695]",
+        "БП": "Блок питания 650W DeepCool PF650 [ID 421784]",
+        "кулер": "Кулер DeepCool AG400 [ID 418597]",
+        "корпус": "Корпус Zalman T8 Black [ID 387081]"
+      },
+      "failures": [],
+      "unknown": [],
+      "price_rub": 112480.0,
+      "inputs": {
+        "performance": 75,
+        "budget": 100,
+        "upgrade": 49.42528735632184
+      },
+      "status": "candidate",
+      "score": 75.94842105263157
+    },
+    {
+      "name": "Ryzen 7 5700G / iGPU",
+      "case": "06_office_igpu",
+      "selection": {
+        "процессор": "Процессор AMD Ryzen 7 5700G OEM [ID 399912]",
+        "видеокарта": "Без отдельной видеокарты",
+        "плата": "Материнская плата ASUS PRIME B550M-K [ID 356525]",
+        "озу": "Оперативная память 16GB DDR4 3200MHz Netac (NTBSD4P32SP-16) [ID 8065]",
+        "SSD": "Накопитель SSD 1TB Kingston NV3 (SNV3S/1000G) [ID 699695]",
+        "БП": "Блок питания 650W DeepCool PF650 [ID 421784]",
+        "кулер": "Кулер DeepCool AG400 [ID 418597]",
+        "корпус": "Корпус Zalman T8 Black [ID 387081]"
+      },
+      "failures": [],
+      "unknown": [],
+      "price_rub": 69740.0,
+      "inputs": {
+        "performance": 15,
+        "budget": 100,
+        "upgrade": 100
+      },
+      "status": "candidate",
+      "score": 61.96368243243243
+    }
+  ],
+  "excluded": [
+    {
+      "name": "Ryzen 5 7600X / RTX 3070",
+      "case": "16_am5_yes",
+      "selection": {
+        "процессор": "Процессор AMD Ryzen 5 7600X OEM [ID 419163]",
+        "видеокарта": "Видеокарта NVIDIA GeForce RTX 3070 CBR 8GB (VGA-STX3070-8G-RTL) [ID 1056130]",
+        "плата": "Материнская плата ASRock B650M Pro X3D [ID 494793]",
+        "озу": "Оперативная память 32GB DDR5 4800MHz ADATA (AD5U480016G-DT) (2x16GB KIT) [ID 653224]",
+        "SSD": "Накопитель SSD 1TB Kingston NV3 (SNV3S/1000G) [ID 699695]",
+        "БП": "Блок питания 650W DeepCool PF650 [ID 421784]",
+        "кулер": "Кулер DeepCool AG400 [ID 418597]",
+        "корпус": "Корпус Zalman T8 Black [ID 387081]"
+      },
+      "failures": [],
+      "unknown": [],
+      "price_rub": 152120.0,
+      "inputs": {
+        "performance": 95,
+        "budget": 46.466666666666654,
+        "upgrade": 12.456747404844291
+      },
+      "status": "over_budget"
+    },
+    {
+      "name": "Разные сокеты",
+      "case": "03_socket_no",
+      "selection": {
+        "процессор": "Процессор AMD Ryzen 5 5600 OEM [ID 418665]",
+        "видеокарта": "Видеокарта NVIDIA GeForce RTX 5060 Gigabyte WINDFORCE OC 8GB (GV-N5060WF2OC-8GD) [ID 500471]",
+        "плата": "Материнская плата ASRock B650M Pro X3D [ID 494793]",
+        "озу": "Оперативная память 16GB DDR4 3200MHz Netac (NTBSD4P32SP-16) [ID 8065]",
+        "SSD": "Накопитель SSD 1TB Kingston NV3 (SNV3S/1000G) [ID 699695]",
+        "БП": "Блок питания 650W DeepCool PF650 [ID 421784]",
+        "кулер": "Кулер DeepCool AG400 [ID 418597]",
+        "корпус": "Корпус Zalman T8 Black [ID 387081]"
+      },
+      "failures": [
+        "Сокет процессора и платы",
+        "Тип оперативной памяти"
+      ],
+      "unknown": [],
+      "status": "incompatible"
+    },
+    {
+      "name": "Несовместимый тип памяти",
+      "case": "04_ram_no",
+      "selection": {
+        "процессор": "Процессор AMD Ryzen 5 5600 OEM [ID 418665]",
+        "видеокарта": "Видеокарта NVIDIA GeForce RTX 5060 Gigabyte WINDFORCE OC 8GB (GV-N5060WF2OC-8GD) [ID 500471]",
+        "плата": "Материнская плата ASUS PRIME B550M-K [ID 356525]",
+        "озу": "Оперативная память 32GB DDR5 4800MHz ADATA (AD5U480016G-DT) (2x16GB KIT) [ID 653224]",
+        "SSD": "Накопитель SSD 1TB Kingston NV3 (SNV3S/1000G) [ID 699695]",
+        "БП": "Блок питания 650W DeepCool PF650 [ID 421784]",
+        "кулер": "Кулер DeepCool AG400 [ID 418597]",
+        "корпус": "Корпус Zalman T8 Black [ID 387081]"
+      },
+      "failures": [
+        "Тип оперативной памяти"
+      ],
+      "unknown": [],
+      "status": "incompatible"
+    },
+    {
+      "name": "Недостаточная мощность БП",
+      "case": "05_power_no",
+      "selection": {
+        "процессор": "Процессор AMD Ryzen 5 5600 OEM [ID 418665]",
+        "видеокарта": "Видеокарта NVIDIA GeForce RTX 5090 Palit GameRock OC 32GB (NE75090S19R5-GB2020G) [ID 732634]",
+        "плата": "Материнская плата ASUS PRIME B550M-K [ID 356525]",
+        "озу": "Оперативная память 16GB DDR4 3200MHz Netac (NTBSD4P32SP-16) [ID 8065]",
+        "SSD": "Накопитель SSD 1TB Kingston NV3 (SNV3S/1000G) [ID 699695]",
+        "БП": "Блок питания 400W DeepCool PF400 [ID 421779]",
+        "кулер": "Кулер DeepCool AG400 [ID 418597]",
+        "корпус": "Корпус Zalman T8 Black [ID 387081]"
+      },
+      "failures": [
+        "Ориентир мощности БП",
+        "Длина видеокарты"
+      ],
+      "unknown": [],
+      "status": "incompatible"
+    }
+  ]
+}
